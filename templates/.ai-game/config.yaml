@@ -1,0 +1,39 @@
+# Commit this file with the project. Fill in values before the first implementation task.
+project:
+  name: "REPLACE_ME"
+  one_sentence_goal: "REPLACE_ME"
+  target_platform: "REPLACE_ME"
+
+constraints:
+  # Keep this short: only constraints that must survive every AI turn.
+  - "REPLACE_ME"
+
+commands:
+  install: "REPLACE_ME"
+  dev: "REPLACE_ME"
+  build: "REPLACE_ME"
+  test: "REPLACE_ME"
+  lint_or_typecheck: "REPLACE_ME"
+
+proof_ladder:
+  # Declare how this project gathers each proof type.
+  l0_static: "REPLACE_ME"
+  l1_launch: "REPLACE_ME"
+  l2_deterministic: "REPLACE_ME"
+  l3_visual: "REPLACE_ME"
+  l4_performance: "REPLACE_ME"
+  l5_human_playtest: "REPLACE_ME"
+
+truth_scenarios:
+  # Stable scenes, routes, matches, turns, puzzles or sessions make comparison cheap.
+  - id: "REPLACE_ME"
+    purpose: "REPLACE_ME"
+    launch_or_route: "REPLACE_ME"
+
+budgets:
+  # Set real, measured limits rather than copying somebody else's numbers.
+  implementation_run_time_or_credit_limit: "REPLACE_ME"
+  target_frame_time_or_interaction_latency: "REPLACE_ME"
+  target_initial_load_time: "REPLACE_ME"
+  target_asset_transfer_budget: "REPLACE_ME"
+

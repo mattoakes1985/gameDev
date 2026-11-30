@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+node_modules/
+dist/
+build/
+.ai-game/evidence/*.webm
+.ai-game/evidence/*.mp4
+.ai-game/evidence/*.zip

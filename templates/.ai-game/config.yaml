@@ -30,6 +30,11 @@ truth_scenarios:
     purpose: "REPLACE_ME"
     launch_or_route: "REPLACE_ME"
 
+research:
+  # Add only skills/modules that address an active project uncertainty.
+  active_skill_packs: []
+  dossier_location: ".ai-game/research/"
+
 budgets:
   # Set real, measured limits rather than copying somebody else's numbers.
   implementation_run_time_or_credit_limit: "REPLACE_ME"

@@ -19,6 +19,10 @@ Read, in this order:
 
 If any of the first three files is absent, perform `R0` reconnaissance and propose the smallest setup task. Do not invent architecture or product requirements.
 
+## Research routing
+
+When the active uncertainty concerns genre, player behaviour, systems balance, game AI, or art direction, use the matching folder in `skills/` before implementation. Require a compact dossier in `.ai-game/research/` that identifies the decision, source quality, evidence, inference and next experiment. Research must narrow an implementation decision; it must not become a general reading exercise.
+
 ## Turn contract
 
 Before editing, report:

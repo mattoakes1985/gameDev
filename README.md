@@ -45,6 +45,10 @@ Read [Core Framework](docs/CORE-FRAMEWORK.md) for the rules that apply to every 
 
 The included [flight-sim module](modules/flight-sim/README.md) is an example and an optional pack—not a hidden assumption of the harness.
 
+## Research skill pack
+
+The [research skills](skills/README.md) turn discovery into a reusable, evidence-bounded phase before implementation. They cover game type, player behaviour, systems/math, game AI, and art direction. Each produces a compact dossier linked to an implementation decision or experiment; none authorises copying protected content or launching a broad build.
+
 ## Daily use
 
 1. Set one active task in `.ai-game/STATE.md`.
@@ -76,6 +80,7 @@ Do not issue “keep improving it” prompts. They have no cost boundary or defi
 | `.ai-game/ITERATION_LOG.csv` | Cost/evidence/rework data. |
 | `.ai-game/evidence/` | Screenshots, recordings and measurement output referenced by the log. |
 | `AGENTS.md` | Persistent agent behaviour and repository instructions. |
+| `.ai-game/research/` | Research log and decision-ready evidence dossiers. |
 
 ## The proof ladder
 

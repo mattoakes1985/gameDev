@@ -53,6 +53,8 @@ For a manual setup, copy `templates/.ai-game/` into the project root and merge t
 
 Read [Core Framework](docs/CORE-FRAMEWORK.md) for the rules that apply to every game. Read [Genre Modules](docs/GENRE-MODULES.md) before creating or activating a module.
 
+Use [Technology Selection](docs/TECHNOLOGY-SELECTION.md) to choose a stack through a bounded evidence spike instead of an engine popularity contest. Use [Art Production](docs/ART-PRODUCTION.md) to take an original visual family from a gameplay-reading need through provenance, validation and performance evidence.
+
 The included [flight-sim module](modules/flight-sim/README.md) is an example and an optional pack—not a hidden assumption of the harness.
 
 ## Research skill pack

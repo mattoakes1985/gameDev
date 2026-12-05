@@ -81,3 +81,11 @@ Every scenario records: launch method, deterministic inputs/seeds where possible
 
 Fast action games need input response and encounter readability proof. Strategy games need information, AI and equilibrium proof. Narrative games need pacing, branch and comprehension proof. A generic workflow should not pretend one benchmark proves all of these. Modules add those tests without infecting every project with genre-specific architecture.
 
+## Technology neutrality
+
+Core files and genre modules define production questions and evidence, not a toolchain. They must
+not require an engine, language, renderer, editor, CI provider or runtime dependency. When a
+project needs a repeatable engine-specific build, editor inspection or capture process, use an
+opt-in technology adapter that translates existing proof levels into that toolchain's commands.
+See [Framework Architecture](ARCHITECTURE.md).
+

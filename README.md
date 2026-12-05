@@ -9,6 +9,10 @@ The harness has two layers:
 * **Core:** genre-agnostic production discipline—task contracts, proof, project memory, cost controls, playtesting and performance evidence.
 * **Modules:** small optional packs defining the genre’s player verbs, truth scenarios, acceptance rubrics and risks. Modules add no engine architecture by themselves.
 
+Optional **technology adapters** live separately from both layers. They document how a particular
+toolchain collects the core proof levels; they never make an engine, runtime dependency or editor
+mandatory. See [Framework Architecture](docs/ARCHITECTURE.md) and [adapters](adapters/README.md).
+
 ## What it optimises
 
 ```text
@@ -36,6 +40,12 @@ bash ./scripts/init-project.sh /absolute/path/to/your-game --module flight-sim
 ```
 
 The script adds `.ai-game/` and, only when absent, `AGENTS.md`. It never overwrites an existing file. Review the generated files, fill in `.ai-game/config.yaml`, then commit them with the game project.
+
+Before the first implementation task, run the technology-neutral setup check:
+
+```bash
+bash ./scripts/doctor.sh /absolute/path/to/your-game
+```
 
 For a manual setup, copy `templates/.ai-game/` into the project root and merge the useful parts of `templates/AGENTS.md` into the project’s existing agent instructions. To add a module manually, copy its `modules/<module-name>/README.md` to `.ai-game/modules/<module-name>/README.md`.
 
@@ -79,6 +89,7 @@ Do not issue “keep improving it” prompts. They have no cost boundary or defi
 | `.ai-game/PROMPTS.md` | Reusable bounded task prompts. |
 | `.ai-game/ITERATION_LOG.csv` | Cost/evidence/rework data. |
 | `.ai-game/evidence/` | Screenshots, recordings and measurement output referenced by the log. |
+| `.ai-game/evidence/manifest.jsonl` | Structured metadata for each evidence item: scenario, build, environment and observation. |
 | `AGENTS.md` | Persistent agent behaviour and repository instructions. |
 | `.ai-game/research/` | Research log and decision-ready evidence dossiers. |
 
@@ -103,6 +114,7 @@ L5  human playtest observation
 * Performance work requires a baseline and the same repeatable route/scene afterwards.
 * New dependencies, frameworks, generic entity systems and broad refactors require a recorded decision.
 * Every five implementation turns, review the log instead of starting another feature.
+* The core remains technology-agnostic; place toolchain-specific process guidance in an opt-in adapter, never a core file or genre module.
 
 ## Evidence basis
 

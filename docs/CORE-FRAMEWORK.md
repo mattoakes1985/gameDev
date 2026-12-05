@@ -32,10 +32,12 @@ Keep these intentionally small:
 * `config.yaml`: platform, constraints, commands, proof methods, performance budgets and truth scenarios.
 * `STATE.md`: one active task, latest proof, invariants and next candidates.
 * `DECISIONS.md`: choices with a measurable revisit trigger.
+* `PRODUCT_BRIEF.md`: human-owned player promise, success signals, constraints and non-goals.
+* `ROADMAP.md`: a small Now / Next / Later outcome view, with milestone-level MoSCoW boundaries.
 * `ITERATION_LOG.csv`: cost, outcome, evidence and rework cause.
 * `evidence/`: only the files cited in the log.
 
-The harness does not own a giant game-design document. A project may have one, but agents should read only the relevant section for the active task.
+The harness does not own a giant game-design document, an unbounded backlog or ceremonial reporting. A project may have deeper design material, but agents should read only the relevant section for the active task. See [Product and Delivery Discipline](PRODUCT-DELIVERY.md) for the human-owned roadmap and evidence-led review loop.
 
 ## Game-agnostic phase gates
 

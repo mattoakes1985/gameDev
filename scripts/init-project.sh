@@ -59,6 +59,10 @@ copy_if_missing "$template_dir/.ai-game/evidence/manifest.jsonl" ".ai-game/evide
 copy_if_missing "$template_dir/.ai-game/evidence/VISUAL_REVIEW_TEMPLATE.md" ".ai-game/evidence/VISUAL_REVIEW_TEMPLATE.md"
 copy_if_missing "$template_dir/.ai-game/research/README.md" ".ai-game/research/README.md"
 copy_if_missing "$template_dir/.ai-game/research/DOSSIER_TEMPLATE.md" ".ai-game/research/DOSSIER_TEMPLATE.md"
+copy_if_missing "$template_dir/.ai-game/research/TECHNOLOGY_DECISION_TEMPLATE.md" ".ai-game/research/TECHNOLOGY_DECISION_TEMPLATE.md"
+copy_if_missing "$template_dir/.ai-game/research/ART_PRODUCTION_BRIEF_TEMPLATE.md" ".ai-game/research/ART_PRODUCTION_BRIEF_TEMPLATE.md"
+copy_if_missing "$template_dir/.ai-game/assets/README.md" ".ai-game/assets/README.md"
+copy_if_missing "$template_dir/.ai-game/assets/ASSET_MANIFEST.csv" ".ai-game/assets/ASSET_MANIFEST.csv"
 
 if [[ -n "$module_name" ]]; then
   copy_if_missing "$module_source" ".ai-game/modules/$module_name/README.md"

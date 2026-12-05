@@ -55,6 +55,8 @@ copy_if_missing "$template_dir/.ai-game/DECISIONS.md" ".ai-game/DECISIONS.md"
 copy_if_missing "$template_dir/.ai-game/ITERATION_LOG.csv" ".ai-game/ITERATION_LOG.csv"
 copy_if_missing "$template_dir/.ai-game/PROMPTS.md" ".ai-game/PROMPTS.md"
 copy_if_missing "$template_dir/.ai-game/evidence/README.md" ".ai-game/evidence/README.md"
+copy_if_missing "$template_dir/.ai-game/evidence/manifest.jsonl" ".ai-game/evidence/manifest.jsonl"
+copy_if_missing "$template_dir/.ai-game/evidence/VISUAL_REVIEW_TEMPLATE.md" ".ai-game/evidence/VISUAL_REVIEW_TEMPLATE.md"
 copy_if_missing "$template_dir/.ai-game/research/README.md" ".ai-game/research/README.md"
 copy_if_missing "$template_dir/.ai-game/research/DOSSIER_TEMPLATE.md" ".ai-game/research/DOSSIER_TEMPLATE.md"
 

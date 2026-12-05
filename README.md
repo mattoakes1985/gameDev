@@ -80,6 +80,7 @@ Do not issue “keep improving it” prompts. They have no cost boundary or defi
 | `I1` | One bounded implementation task | Yes, named scope only |
 | `V1` | Verification / measurement | No, unless a failed check explicitly permits a tiny fix |
 | `D1` | Root-cause diagnosis | No speculative fixes |
+| `K1` | Keep, replace or descope a foundation | No |
 
 ## Required project files
 
@@ -115,6 +116,7 @@ L5  human playtest observation
 * Visual work requires before/after evidence from the same camera, lighting and scene.
 * Performance work requires a baseline and the same repeatable route/scene afterwards.
 * New dependencies, frameworks, generic entity systems and broad refactors require a recorded decision.
+* Two passes that leave the same quality bar unmet force a `K1` review.
 * Every five implementation turns, review the log instead of starting another feature.
 * The core remains technology-agnostic; place toolchain-specific process guidance in an opt-in adapter, never a core file or genre module.
 

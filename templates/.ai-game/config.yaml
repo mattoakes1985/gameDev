@@ -15,6 +15,13 @@ commands:
   test: "REPLACE_ME"
   lint_or_typecheck: "REPLACE_ME"
 
+quality_bar:
+  # Observable comparisons the user will judge. One entry per foundation.
+  - id: "REPLACE_ME"
+    reference: "REPLACE_ME"
+    pass_condition: "REPLACE_ME"
+    method_can_reach_it_because: "REPLACE_ME"
+
 proof_ladder:
   # Declare how this project gathers each proof type.
   l0_static: "REPLACE_ME"

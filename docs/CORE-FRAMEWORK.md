@@ -77,6 +77,16 @@ Every scenario records: launch method, deterministic inputs/seeds where possible
 * Record a decision when reopening it would cost more than reading a page.
 * Remove experiments and unused abstractions once their evidence has been retained.
 
+### Foundations before polish
+
+* **Ambition check.** Before implementation, state the quality bar as observable comparisons with a reference, and for each foundation (simulation, assets, world, interface, engine) say why its current method can reach that bar. If it cannot, replace it or lower the bar with the user. Do not refine it.
+* **Stalled bar rule.** After two passes that leave the same quality bar unmet, even if each passed its own checks, the next turn is `K1` (keep, replace or descope). A third pass with the same method is not allowed.
+* **Sufficient change.** Choose the smallest change that can meet the bar. This may be replacing a subsystem. Do not choose a smaller change that cannot meet it.
+* **Tests are not all requirements.** Label each threshold as sourced, user-agreed or characterisation. Characterisation thresholds only record current behaviour and may be replaced with the foundation they describe. Never reject a sourced correction only because they fail.
+* **Reuse before building.** Look for licensed assets, data and libraries first. Record licence and provenance. Require original work only when the user asks for it.
+* **The user judges quality.** Builds and agent screenshots prove that something runs, not that it is good. Show a side-by-side with the reference and record the user's verdict.
+
+
 ## Why modules exist
 
 Fast action games need input response and encounter readability proof. Strategy games need information, AI and equilibrium proof. Narrative games need pacing, branch and comprehension proof. A generic workflow should not pretend one benchmark proves all of these. Modules add those tests without infecting every project with genre-specific architecture.

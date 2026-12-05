@@ -27,7 +27,7 @@ When the active uncertainty concerns genre, player behaviour, systems balance, g
 
 Before editing, report:
 
-* Task ID and turn type (`R0`, `R1`, `I1`, `V1`, or `D1`).
+* Task ID and turn type (`R0`, `R1`, `I1`, `V1`, `D1`, or `K1`).
 * One player-visible outcome or one decision/diagnosis outcome.
 * Allowed files/systems and explicit exclusions.
 * Required evidence level and exact command, route or input sequence.
@@ -38,11 +38,20 @@ If one is missing, request it or use a read-only turn. Do not silently broaden t
 ## Implementation rules
 
 * Implement only the active task.
-* Prefer direct, concrete code and existing project conventions over generic frameworks or speculative abstractions.
+* Prefer direct, concrete code over speculative abstractions, but do not preserve a convention or subsystem that cannot meet the quality bar.
 * Keep simulation truth separate from render/UI/debug presentation.
-* Do not add a dependency, new framework, major asset set, system rewrite or generic architecture without an accepted decision record.
+* A dependency, licensed asset set or subsystem replacement needs a decision record, which the agent should propose as soon as the current method cannot meet the bar.
 * Never claim a visual, gameplay or performance result without the appropriate observed evidence.
 * Do not begin the next task after finishing the current one.
+
+## Foundations before polish
+
+* **Ambition check.** Before implementation, state the quality bar as observable comparisons with a reference, and for each foundation (simulation, assets, world, interface, engine) say why its current method can reach that bar. If it cannot, replace it or lower the bar with the user. Do not refine it.
+* **Stalled bar rule.** After two passes that leave the same quality bar unmet, even if each passed its own checks, the next turn is `K1` (keep, replace or descope). A third pass with the same method is not allowed.
+* **Sufficient change.** Choose the smallest change that can meet the bar. This may be replacing a subsystem. Do not choose a smaller change that cannot meet it.
+* **Tests are not all requirements.** Label each threshold as sourced, user-agreed or characterisation. Characterisation thresholds only record current behaviour and may be replaced with the foundation they describe. Never reject a sourced correction only because they fail.
+* **Reuse before building.** Look for licensed assets, data and libraries first. Record licence and provenance. Require original work only when the user asks for it.
+* **The user judges quality.** Builds and agent screenshots prove that something runs, not that it is good. Show a side-by-side with the reference and record the user's verdict.
 
 ## Verification and recovery
 

@@ -44,3 +44,11 @@ state, asset or rendering transition. Return observations, likely root cause wit
 and no more than two bounded experiments. Do not make a speculative third fix.
 ```
 
+## K1 — Keep, replace or descope
+
+```text
+Do not edit code. Compare the running game with the reference bar side by side. For each unmet
+item name the foundation responsible and whether its current method can ever meet the bar.
+Search for existing licensed assets, data and libraries. Recommend keep, replace or descope,
+with the cost and risk of each, and say plainly if the goal itself is unrealistic.
+```

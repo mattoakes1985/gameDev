@@ -19,6 +19,12 @@ Keep this factual and compact. It is cross-session memory, not a development dia
 * **Stop condition:** REPLACE_ME
 * **Status:** Not started
 
+## Quality bar status
+
+| Bar id | Passes attempted with current method | User verdict |
+| --- | ---: | --- |
+| REPLACE_ME | 0 | Not judged |
+
 ## Latest verified state
 
 * **Date:** REPLACE_ME

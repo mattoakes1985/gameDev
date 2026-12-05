@@ -54,6 +54,9 @@ copy_if_missing "$template_dir/.ai-game/STATE.md" ".ai-game/STATE.md"
 copy_if_missing "$template_dir/.ai-game/DECISIONS.md" ".ai-game/DECISIONS.md"
 copy_if_missing "$template_dir/.ai-game/ITERATION_LOG.csv" ".ai-game/ITERATION_LOG.csv"
 copy_if_missing "$template_dir/.ai-game/PROMPTS.md" ".ai-game/PROMPTS.md"
+copy_if_missing "$template_dir/.ai-game/PRODUCT_BRIEF.md" ".ai-game/PRODUCT_BRIEF.md"
+copy_if_missing "$template_dir/.ai-game/ROADMAP.md" ".ai-game/ROADMAP.md"
+copy_if_missing "$template_dir/.ai-game/DELIVERY_REVIEW_TEMPLATE.md" ".ai-game/DELIVERY_REVIEW_TEMPLATE.md"
 copy_if_missing "$template_dir/.ai-game/evidence/README.md" ".ai-game/evidence/README.md"
 copy_if_missing "$template_dir/.ai-game/evidence/manifest.jsonl" ".ai-game/evidence/manifest.jsonl"
 copy_if_missing "$template_dir/.ai-game/evidence/VISUAL_REVIEW_TEMPLATE.md" ".ai-game/evidence/VISUAL_REVIEW_TEMPLATE.md"
@@ -70,5 +73,5 @@ fi
 
 echo
 echo "Harness installed without overwriting files."
-echo "Next: fill in $target_dir/.ai-game/config.yaml and STATE.md, then commit the harness files."
+echo "Next: fill in config.yaml, PRODUCT_BRIEF.md, ROADMAP.md and STATE.md, then commit the harness files."
 

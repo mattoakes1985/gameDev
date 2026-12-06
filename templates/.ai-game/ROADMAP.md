@@ -4,9 +4,11 @@ This is a small outcome roadmap, not an exhaustive backlog. The human owns prior
 
 ## Now — current milestone
 
+For the first milestone, carry over the playable moment and player evidence from `PRODUCT_BRIEF.md`.
+
 | Outcome | MoSCoW | Evidence required | Dependencies / risk | Review trigger |
 | --- | --- | --- | --- | --- |
-| REPLACE_ME | Must | Should | Could | REPLACE_ME | REPLACE_ME | REPLACE_ME |
+| REPLACE_ME | Must | REPLACE_ME | REPLACE_ME | REPLACE_ME |
 
 ## Next — likely outcomes, pending discovery
 

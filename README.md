@@ -39,7 +39,7 @@ bash ./scripts/init-project.sh /absolute/path/to/your-game
 bash ./scripts/init-project.sh /absolute/path/to/your-game --module flight-sim
 ```
 
-The script adds `.ai-game/` and, only when absent, `AGENTS.md`. It never overwrites an existing file. Review the generated files, fill in `.ai-game/config.yaml`, then commit them with the game project.
+The script adds `.ai-game/` and, only when absent, `AGENTS.md`. It never overwrites an existing file. Start with `.ai-game/PRODUCT_BRIEF.md`. Agree what the creator wants to experience in the first playable build and how they will judge it. Use that moment for the first roadmap entry, then complete `.ai-game/config.yaml` and the active task in `.ai-game/STATE.md`. Commit the completed records with the game project.
 
 Before the first implementation task, run the technology-neutral setup check:
 

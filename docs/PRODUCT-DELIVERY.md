@@ -6,7 +6,11 @@ The harness is not a project-management suite. It supplies the smallest product 
 
 A human is accountable for product intent, priorities and acceptance. The AI may research, propose, implement, measure and report, but it must not silently change the target player, commercial scope, safety/accessibility position, release promise or a recorded priority.
 
-Start each project with `.ai-game/PRODUCT_BRIEF.md`. Keep it to the player problem, player promise, current outcome, success signals, constraints and non-goals. It is deliberately shorter than a conventional game-design document. Link to deeper design material only when the active task needs it.
+Start with `.ai-game/PRODUCT_BRIEF.md`. Capture what the player comes for and why the creator wants to make this game. Sometimes choosing a particular technique or learning a craft is part of the purpose. Record a production method as a constraint only when the creator requires it. Keep proposed methods open to revision.
+
+Use what the creator has already told you. If an unresolved choice would change the first build, describe two playable versions in ordinary language and ask which they would want to try first. For a puzzle game, that might be “Would you learn more from watching someone discover the rule in one hand-built room, or from playing a fresh puzzle each time they restart?” The first answer favours testing how the rule is taught. The second favours testing whether generated puzzles stay interesting. Either answer gives the team a useful first milestone.
+
+Write down the chosen moment, what can be provisional, and what the creator or a playtester could observe to judge it. Use that moment for the first **Now** entry on the roadmap. Select or adapt a genre scenario that can show it.
 
 ## Outcome roadmaps
 
@@ -63,7 +67,7 @@ Use the lightest review that fits the current decision:
 
 | Review | Decision it supports |
 | --- | --- |
-| First playable | Is the core loop worth continuing? |
+| First playable | Did the player experience what the brief prioritised? What did they do or say that supports that judgement? |
 | Internal milestone | Did the Musts meet their stated evidence? |
 | External playtest | Can representative players understand, operate and enjoy the intended loop? |
 | Release candidate | Is the supported target build, accessible path, error/save behaviour and performance evidence acceptable for the stated release scope? |

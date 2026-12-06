@@ -39,7 +39,7 @@ bash ./scripts/init-project.sh /absolute/path/to/your-game
 bash ./scripts/init-project.sh /absolute/path/to/your-game --module flight-sim
 ```
 
-The script adds `.ai-game/` and, only when absent, `AGENTS.md`. It never overwrites an existing file. Review the generated files, fill in `.ai-game/config.yaml`, then commit them with the game project.
+The script adds `.ai-game/` and, only when absent, `AGENTS.md`. It never overwrites an existing file. Start with `.ai-game/PRODUCT_BRIEF.md`. Agree what the creator wants to experience in the first playable build and how they will judge it. Use that moment for the first roadmap entry, then complete `.ai-game/config.yaml` and the active task in `.ai-game/STATE.md`. Commit the completed records with the game project.
 
 Before the first implementation task, run the technology-neutral setup check:
 
@@ -54,6 +54,8 @@ For a manual setup, copy `templates/.ai-game/` into the project root and merge t
 Read [Core Framework](docs/CORE-FRAMEWORK.md) for the rules that apply to every game. Read [Genre Modules](docs/GENRE-MODULES.md) before creating or activating a module.
 
 Use [Technology Selection](docs/TECHNOLOGY-SELECTION.md) to choose a stack through a bounded evidence spike instead of an engine popularity contest. Use [Art Production](docs/ART-PRODUCTION.md) to take an original visual family from a gameplay-reading need through provenance, validation and performance evidence.
+
+Use [Product and Delivery Discipline](docs/PRODUCT-DELIVERY.md) to turn player intent into an outcome roadmap, milestone-level MoSCoW priorities, bounded AI delivery slices and evidence-led delivery reviews.
 
 The included [flight-sim module](modules/flight-sim/README.md) is an example and an optional pack—not a hidden assumption of the harness.
 
@@ -89,6 +91,9 @@ Do not issue “keep improving it” prompts. They have no cost boundary or defi
 | `.ai-game/STATE.md` | Compact cross-session memory and one active task. |
 | `.ai-game/DECISIONS.md` | Decisions that should not be rediscovered. |
 | `.ai-game/PROMPTS.md` | Reusable bounded task prompts. |
+| `.ai-game/PRODUCT_BRIEF.md` | Human-owned player promise, success signals, constraints and non-goals. |
+| `.ai-game/ROADMAP.md` | Outcome roadmap and milestone-level MoSCoW boundaries. |
+| `.ai-game/DELIVERY_REVIEW_TEMPLATE.md` | Evidence-led milestone or five-turn inspect-and-adapt review. |
 | `.ai-game/ITERATION_LOG.csv` | Cost/evidence/rework data. |
 | `.ai-game/evidence/` | Screenshots, recordings and measurement output referenced by the log. |
 | `.ai-game/evidence/manifest.jsonl` | Structured metadata for each evidence item: scenario, build, environment and observation. |

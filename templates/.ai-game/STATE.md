@@ -10,6 +10,7 @@ Keep this factual and compact. It is cross-session memory, not a development dia
 ## Active task
 
 * **Task ID:** REPLACE_ME
+* **Roadmap item:** REPLACE_ME
 * **Turn type:** R0 | R1 | I1 | V1 | D1
 * **Outcome:** REPLACE_ME
 * **Allowed scope:** REPLACE_ME

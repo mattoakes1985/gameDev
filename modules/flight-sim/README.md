@@ -44,6 +44,8 @@ The player can understand and control an aircraft, make meaningful navigational/
 
 ## Suggested phase refinements
 
+This sequence suits a project whose first question is handling. If the brief prioritises recognising a place from the air, start with one short landmark route and enough control to fly it. Each scenario’s stop condition applies while testing that scenario.
+
 1. Flight box: controls, camera, telemetry and recovery on simple terrain.
 2. Readable theatre strip: base, landmarks, visibility and performance route.
 3. One aircraft visual asset: silhouette/material/LOD validation at gameplay ranges.

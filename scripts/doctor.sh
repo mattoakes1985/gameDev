@@ -27,6 +27,9 @@ required_files=(
   ".ai-game/STATE.md"
   ".ai-game/DECISIONS.md"
   ".ai-game/PROMPTS.md"
+  ".ai-game/PRODUCT_BRIEF.md"
+  ".ai-game/ROADMAP.md"
+  ".ai-game/DELIVERY_REVIEW_TEMPLATE.md"
   ".ai-game/ITERATION_LOG.csv"
   ".ai-game/evidence/README.md"
   ".ai-game/evidence/manifest.jsonl"
@@ -39,6 +42,8 @@ config="$project_root/.ai-game/config.yaml"
 state="$project_root/.ai-game/STATE.md"
 log="$project_root/.ai-game/ITERATION_LOG.csv"
 manifest="$project_root/.ai-game/evidence/manifest.jsonl"
+product_brief="$project_root/.ai-game/PRODUCT_BRIEF.md"
+roadmap="$project_root/.ai-game/ROADMAP.md"
 
 if [[ -f "$config" ]]; then
   for pattern in '^project:' '^  name:' '^  one_sentence_goal:' '^  target_platform:' '^commands:' '^  build:' '^  test:' '^proof_ladder:' '^  l0_static:' '^  l5_human_playtest:' '^truth_scenarios:' '^budgets:'; do
@@ -47,13 +52,13 @@ if [[ -f "$config" ]]; then
 fi
 
 if [[ -f "$state" ]]; then
-  for field in 'Task ID' 'Turn type' 'Outcome' 'Allowed scope' 'Explicit exclusions' 'Acceptance proof' 'Run budget' 'Stop condition' 'Status'; do
+  for field in 'Task ID' 'Roadmap item' 'Turn type' 'Outcome' 'Allowed scope' 'Explicit exclusions' 'Acceptance proof' 'Run budget' 'Stop condition' 'Status'; do
     if grep -Fq "**$field:**" "$state"; then :; else fail "STATE.md lacks active-task field: $field"; fi
   done
 fi
 
-if [[ -f "$config" && -f "$state" && -f "$log" && -f "$manifest" ]]; then
-  if grep -RIn --exclude='DOSSIER_TEMPLATE.md' --exclude='VISUAL_REVIEW_TEMPLATE.md' --exclude='ADAPTER_TEMPLATE.md' 'REPLACE_ME' "$config" "$state" "$log" "$manifest" >/dev/null; then
+if [[ -f "$config" && -f "$state" && -f "$log" && -f "$manifest" && -f "$product_brief" && -f "$roadmap" ]]; then
+  if grep -RIn --exclude='DOSSIER_TEMPLATE.md' --exclude='VISUAL_REVIEW_TEMPLATE.md' --exclude='DELIVERY_REVIEW_TEMPLATE.md' --exclude='ADAPTER_TEMPLATE.md' 'REPLACE_ME' "$config" "$state" "$log" "$manifest" "$product_brief" "$roadmap" >/dev/null; then
     fail "Unresolved REPLACE_ME placeholder in active harness records"
   else
     pass "No unresolved placeholders in active harness records"
